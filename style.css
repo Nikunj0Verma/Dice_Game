@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito", sans-serif;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+body {
+    background-image: linear-gradient(to top left, #753682 0%, #bf2e34 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 780px;
+}
+
+main {
+    width: 65%;
+    border: 2px solid black;
+    display: flex;
+    height: 77vh;
+    border-radius: 9px;
+    filter: blur();
+    box-shadow: 0 3rem 5rem rgba(0, 0, 0, .25);
+    background-color: rgba(255, 255, 255, .35);
+    border-style: none;
+}
+
+.player-one {
+    flex-direction: column;
+    padding-top: 90px;
+    width: 50%;
+    border-bottom-left-radius: 9px;
+    border-top-left-radius: 9px;
+    word-spacing: 4px;
+}
+
+.first {
+    font-size: 40px;
+    color: #333333;
+    padding-bottom: 10px;
+}
+
+.bold {
+    font-weight: 650;
+}
+
+.score1 {
+    font-size: 80px;
+    color: #c7365f;
+}
+
+.player-two {
+    flex-direction: column;
+    padding-top: 90px;
+    width: 50%;
+    border-bottom-right-radius: 9px;
+    border-top-right-radius: 9px;
+    word-spacing: 4px;
+}
+
+.second {
+    font-size: 40px;
+    color: #333333;
+    padding-bottom: 10px;
+}
+
+.score2 {
+    font-size: 80px;
+    color: #c7365f;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    margin-top: 128px;
+    color: white;
+    border: 2px solid black;
+    background-color: #c7365f;
+    padding: 20px;
+    padding-left: 64px;
+    padding-right: 64px;
+    border-style: none;
+    border-radius: 9px;
+}
+
+.current1 {
+    color: #DDDDDD;
+    font-size: 17px;
+    padding-bottom: 10px;
+}
+
+.current-score1 {
+    font-size: 35px;
+}
+
+.current2 {
+    color: #DDDDDD;
+    font-size: 17px;
+    padding-bottom: 10px;
+}
+
+.current-score2 {
+    font-size: 35px;
+}
+
+.mid {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: 50%;
+    margin-top: 40px;
+}
+
+.new-game {
+    transform: translateX(-50%);
+    background-color: rgba(255, 255, 255, .6);
+    padding: 11px 25px;
+    border-style: none;
+    backdrop-filter: blur(10px);
+    transition: all .2s;
+    cursor: pointer;
+    box-shadow: 0 1.75rem 3.5rem rgba(0, 0, 0, .1);
+    border-radius: 100px;
+    font-size: 18px;
+    color: #444444;
+    box-sizing: inherit;
+    font-family: inherit;
+    width: 145px;
+    position: absolute;
+
+}
+
+.new-game:active {
+    transform: translate(-50%, 3px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, .15);
+}
+
+.roll-dice {
+    transform: translateX(-50%);
+    margin-top: 45.6vh;
+    background-color: rgba(255, 255, 255, .6);
+    padding: 11px;
+    border-style: none;
+    transition: all .2s;
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+    box-shadow: 0 1.75rem 3.5rem rgba(0, 0, 0, .1);
+    border-radius: 100px;
+    font-family: inherit;
+    font-size: 18px;
+    color: #444444;
+    position: absolute;
+    width: 185px;
+}
+
+.roll-dice:active {
+    transform: translate(-50%, 3px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, .15);
+}
+
+.hold {
+    transform: translateX(-50%);
+    position: absolute;
+    margin-top: 54vh;
+    background-color: rgba(255, 255, 255, .6);
+    padding: 11px;
+    border-style: none;
+    backdrop-filter: blur(10px);
+    transition: all .2s;
+    cursor: pointer;
+    box-shadow: 0 1.75rem 3.5rem rgba(0, 0, 0, .1);
+    border-radius: 100px;
+    font-family: inherit;
+    font-size: 18px;
+    color: #444444;
+    width: 145px;
+}
+
+.hold:active {
+    transform: translate(-50%, 3px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, .15);
+}
+
+.dice img {
+    transform: translateX(-50%);
+    position: absolute;
+    width: 100px;
+    top: 16vh;
+    box-shadow: 0 1.75rem 3.5rem rgba(0, 0, 0, .1);
+}
+
+.chance-1 {
+    background-color: rgba(255, 255, 255, .35)
+}
+
+.chance-2 {
+    background-color: rgba(255, 255, 255, .4)
+}
+
+.player_active {
+    background-color: rgba(255, 255, 255, .4)
+}
+
+.opacity {
+    opacity: 0.8;
+}
